@@ -6,7 +6,7 @@ Engineering Playbook 03 · v1.0 · Less hype. More building.
 
 Build a synthetic customer support agent that routes requests, selects bounded read-only tools, grounds responses in facts, and pauses before a simulated refund.
 
-![Complete graph](diagrams/architecture.svg)
+![Complete graph](diagrams/architecture.png)
 
 ## Quick start
 Python 3.11+ (validation used 3.12). From the repository root:
