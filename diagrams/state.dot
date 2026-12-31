@@ -1,0 +1,2 @@
+digraph G { graph [rankdir=LR,bgcolor="#FFFCF6",pad=0.15,nodesep=.25,ranksep=.35,fontname="Lato",fontsize=15]; node [shape=box,style="rounded,filled",fillcolor="#E4F0EF",color="#168592",fontcolor="#103B40",fontname="Lato",fontsize=14,margin=".15,.1"]; edge [color="#56686D",fontname="Lato",fontsize=11,arrowsize=.7]; a[label="query: order
+audit: []"]; b[label="receive"]; c[label="audit: received"]; d[label="inspect"]; e[label="audit: received, inspected"]; a->b->c->d->e;}

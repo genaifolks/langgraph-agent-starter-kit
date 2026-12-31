@@ -1,0 +1,15 @@
+# Agent engineering readiness checklist
+- [ ] Business problem needs model-driven decisions, not only rules.
+- [ ] State fields, reducers, lifetimes and retention policy are explicit.
+- [ ] Every tool has a schema, owner scope and independent access check.
+- [ ] External data and prompts cannot broaden tool permissions.
+- [ ] Required evidence is validated before a response or action.
+- [ ] Execution, latency, retry and cost budgets are enforced.
+- [ ] Sensitive actions require verified approval bound to exact proposal.
+- [ ] Writes are atomic/idempotent; retries and duplicate requests are tested.
+- [ ] Checkpoints isolate tenants and sessions; recovery is tested.
+- [ ] Unknown inputs, bad model results and tool failures fail closed.
+- [ ] Deterministic tests and evaluation fixtures run in CI.
+- [ ] Secrets, logs, rate limiting, tracing and retention are configured.
+- [ ] Deployment includes rollback, operational owner and incident playbook.
+- [ ] Live model and load tests are complete before production use.

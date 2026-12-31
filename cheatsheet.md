@@ -1,0 +1,13 @@
+# LangGraph quick reference
+- State: TypedDict declares fields; Annotated[list, add] appends audit events. Return only the changes.
+- Graph: StateGraph(State) -> add_node -> add_edge(START, ...) -> add_edge(..., END) -> compile().
+- Execute: graph.invoke(input, config); graph.stream(input, config, stream_mode="updates").
+- Route: add_conditional_edges(node, router, destinations). Use code for deterministic choices.
+- Tools: model chooses a schema-validated action; runtime checks permission, owner, required facts and arguments.
+- Loop: count permitted calls; reject repeated calls; set recursion_limit; require evidence before responding.
+- Persist: compile(checkpointer=InMemorySaver()); use SqliteSaver for local durable examples.
+- Thread: {"configurable": {"thread_id": "unique-thread"}}. Scope to authenticated tenant in real apps.
+- Human: interrupt(proposal); resume same thread with Command(resume=decision). Node can rerun.
+- Writes: separate approval and execution, revalidate policy, use an atomic idempotency key.
+- Retry: RetryPolicy(max_attempts=2, retry_on=TimeoutError) only for transient, safe operations.
+- Test: verify routes, exact tool arguments, authorization, limits, reject/resume, duplicates and failure paths.

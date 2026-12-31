@@ -1,0 +1,6 @@
+{"query":"Track my order","order_id":"A100","customer_id":"demo-alice","status":"complete","calls":["order","shipping","policy"]}
+{"query":"Policy information","order_id":"A100","customer_id":"demo-alice","status":"complete","calls":["policy"]}
+{"query":"Refund","order_id":"A100","customer_id":"demo-alice","status":"awaiting_approval","calls":["order","policy"]}
+{"query":"Refund","order_id":"B200","customer_id":"demo-bob","status":"complete","calls":["order","policy"]}
+{"query":"Track order","order_id":"B200","customer_id":"demo-alice","status":"escalated","calls":[]}
+{"query":"Tell me a joke","order_id":"A100","customer_id":"demo-alice","status":"escalated","calls":[]}
